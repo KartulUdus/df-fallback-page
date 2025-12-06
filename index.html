@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DonFoca - Tere sõbrad, Don siin</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(to bottom right, #fffbeb, #ffffff, #fff7ed);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .container {
+            max-width: 42rem;
+            width: 100%;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .logo {
+            width: 16rem;
+            height: auto;
+        }
+
+        @media (min-width: 768px) {
+            .logo {
+                width: 20rem;
+            }
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            color: #374151;
+            font-size: 1.125rem;
+            line-height: 1.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .content {
+                font-size: 1.25rem;
+            }
+        }
+
+        .content p:last-of-type {
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .contact {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .contact-text {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+
+        .contact-link {
+            color: #d97706;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-link:hover {
+            color: #b45309;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Large Centered Logo -->
+        <div class="logo-container">
+            <img src="DonFoca_vector_color.svg" alt="Donfoca Bakery" class="logo">
+        </div>
+
+        <!-- Main Heading -->
+        <h1>Tere sõbrad, Don siin.</h1>
+
+        <!-- Description -->
+        <div class="content">
+            <p>
+                ⚠️ Paistab, et meie digitaalsed tunnelid kukkusid jälle kokku! ⚠️
+            </p>
+            <p>
+                Kaevurid said küll kohvipausi, aga teie jäite ukse taha. 
+            </p>
+            <p>
+                Ärge muretsege, perekonna lojaalseimad kaevurid on ametis ja peatselt saab taas sisse.
+            </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact">
+            <p class="contact-text">
+                Küsimused? Kirjutage: 
+                <a href="mailto:don@donfoca.ee" class="contact-link">don@donfoca.ee</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
